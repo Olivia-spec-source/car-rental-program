@@ -62,6 +62,9 @@ const printReceipt = (cost, extra, discount, final, payment, change) => {
     }
   });
 
+  console.log("=================================================")
+  console.log("")
+  console.log("=================================================")
   console.log(`Vehicle cost: $${cost.toFixed(2)}`);
   console.log(`Service cost: $${extra.toFixed(2)}`);
   console.log(`Discount: $${discount.toFixed(2)}`);
